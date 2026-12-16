@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import PageMenu from '../pageMenu'
 import './index.sass'
 
 const EMAIL = 'bahar@baharghadimi.com'
@@ -60,9 +61,9 @@ export default function Work() {
       exit="out"
       variants={pageVariants}
     >
+      <PageMenu />
       <nav className="wk-nav" aria-label="Site">
         <Link to="/" className="wk-home">Bahareh Ghadimi</Link>
-        <Link to="/projects" className="wk-navlink">Projects</Link>
       </nav>
 
       <header className="wk-hero">

@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import PageMenu from '../pageMenu'
 import './index.sass'
 
 const PDF = '/Bahareh-Ghadimi-Resume.pdf'
@@ -113,6 +114,7 @@ export default function Resume() {
       exit="out"
       variants={pageVariants}
     >
+      <PageMenu />
       <nav className="rs-nav" aria-label="Site">
         <Link to="/" className="rs-home">Bahareh Ghadimi</Link>
         <a className="rs-download" href={PDF} download>Download PDF</a>

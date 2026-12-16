@@ -10,7 +10,7 @@ export default function Menu(props) {
       if (nav.current) {
         nav.current.classList.add('slide-in')
       }
-      document.querySelectorAll('li').forEach((item, index) => {
+      nav.current.querySelectorAll('li').forEach((item, index) => {
         setTimeout(() => {
           item.classList.add('slide-down')
         }, 200 * index)
@@ -23,7 +23,7 @@ export default function Menu(props) {
           nav.current.classList.remove('slide-in')
         }
       }, 200)
-      document.querySelectorAll('li').forEach((item, index) => {
+      nav.current.querySelectorAll('li').forEach((item, index) => {
         setTimeout(() => {
           item.classList.add('slide-up')
         }, 100 * index)

@@ -10,5 +10,17 @@ export default [
     link: 'https://northvanvotes.ca/',
     picSrc: '/projects/northvan-votes-results.jpg',
     compressedImg: '/projects/northvan-votes-results-small.jpg'
+  },
+  {
+    number: '02',
+    name: 'Swarm',
+    description: [
+      'AI agents that find market gaps: they ',
+      'read real posts and reviews, and code ',
+      'checks that every quote is real.'
+    ],
+    link: 'https://swarm.baharghadimi.com/',
+    picSrc: '/projects/swarm-research.jpg',
+    compressedImg: '/projects/swarm-research-small.jpg'
   }
 ]

@@ -1,0 +1,40 @@
+// Zero height, so it never covers the page; the icon and panel overflow it.
+.pm-layer
+  position: fixed
+  top: 0
+  left: 0
+  width: 100%
+  height: 0
+  z-index: 5
+  font-family: "Baloo Paaji 2", cursive
+  line-height: normal
+  ~ *
+    transition: opacity 1s
+  &.pm-open ~ *
+    opacity: 0.2
+
+// Same box as .menu-wrap on Projects, so the icon lands in the same place
+.pm-icon
+  position: absolute
+  z-index: 5
+  width: 80vw
+  height: 1vh
+
+@media only screen and (max-width: 1000px)
+  // The icon stays on screen while text scrolls under it
+  .pm-layer .nav-trigger::before
+    content: ''
+    position: absolute
+    top: -10px
+    right: -10px
+    bottom: -10px
+    left: -20px
+    z-index: -1
+    border-radius: 14px
+    background: rgba(255, 255, 255, 0.94)
+  .pm-open .nav-trigger::before
+    background: transparent
+
+@media print
+  .pm-layer
+    display: none
